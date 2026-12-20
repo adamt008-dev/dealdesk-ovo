@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealDesk · Creator inbox</title>
+<style>
+:root{--pine:#103f35;--cta:#11634e;--lime:#d7f385;--ink:#182d27;--muted:#586b64;--line:#dae3db;--paper:#f7f9f5;--serif:Georgia,"Times New Roman",serif;color-scheme:light}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{background:#fffefa;color:var(--ink);font:15px/1.5 "Segoe UI","Helvetica Neue",Arial,sans-serif}
+button,textarea,input{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer;padding:0;text-align:inherit}button:disabled{cursor:default}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #16725a;outline-offset:3px}header button:focus-visible{outline-color:var(--lime)}
+header,.row,.btn,.identity,.quiet,.state,.notice,.controls{display:flex;align-items:center;gap:10px}.row{justify-content:space-between}
+header{background:var(--pine);color:#fffefa;height:66px;padding:0 2.1vw;gap:24px}
+.identity{font:600 26px/1 var(--serif);letter-spacing:-1.1px;margin-right:auto}
+.env,.quiet{font-size:13px;font-weight:550}.env{color:#dce9df;border-left:1px solid #ffffff40;padding-left:20px;margin-left:11px;letter-spacing:0;font-family:"Segoe UI",Arial,sans-serif}
+svg{flex:none;display:block}.btn{padding:0 17px;min-height:40px;border-radius:8px;justify-content:center;background:var(--cta);color:white;font-size:14px;font-weight:650;gap:7px}
+.btn:hover:enabled{filter:brightness(.93)}.btn:disabled{color:#58645c;background:#e4e8e2}header .btn{background:var(--lime);color:var(--pine)}.quiet{gap:6px;color:var(--muted)}header .quiet{color:#fffefa}.quiet:hover:enabled{text-decoration:underline;text-underline-offset:4px}
+main{min-height:calc(100dvh - 66px);display:grid;grid-template-columns:clamp(260px,22vw,330px) minmax(0,1fr) clamp(305px,26vw,410px);grid-template-rows:1fr auto;grid-template-areas:"list mail terms" "list reply terms";max-width:1740px;margin:auto}
+nav,aside{background:var(--paper)}nav{grid-area:list;border-right:1px solid var(--line);padding:25px 12px}nav h2{margin:0 12px 15px;display:flex;align-items:center;gap:9px}
+h2{font-size:19px;line-height:1.3;letter-spacing:-.5px}#count{font:600 12px/1.7 "Segoe UI",sans-serif;background:#e3eae3;border-radius:6px;padding:0 7px;letter-spacing:0}
+#list{display:grid;gap:3px;max-height:calc(100dvh - 160px);overflow:auto;scrollbar-width:thin;padding:3px}
+.item{display:flex;align-items:flex-start;gap:11px;padding:14px 11px;border-radius:10px;border:1px solid transparent;width:100%;min-width:0}
+.item:hover{background:#ecf1eb}.item[aria-current=true]{border-color:#b4d5c5;background:#dfefe5}.item span{display:block}
+.avatar{width:36px;height:36px;display:grid!important;place-items:center;flex:none;border-radius:50%;background:#cfdfd8;color:#174b3d;font:600 18px var(--serif)}
+.lines{min-width:0;flex:1}.lines b,.lines small{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.lines b{letter-spacing:-.22px;font-size:15px}.lines small{color:var(--muted);font-size:13px;margin:1px 0 4px}
+.state{font-size:12px;line-height:1.4;font-weight:650;color:#22634e;gap:6px;display:flex!important}
+.state:before{content:"";display:block;width:6px;height:6px;border-radius:50%;background:currentColor}
+[data-tone=hold],[data-tone=clarify]{color:#875012}[data-tone=block]{color:#a3362d}[data-tone=archive]{color:var(--muted)}
+article{grid-area:mail;padding:30px clamp(24px,3vw,56px) 24px;min-width:0;background:#fff}
+.kicker{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#527066}
+h1{font:400 clamp(28px,2.55vw,42px)/1.12 var(--serif);letter-spacing:-.95px;margin:16px 0 20px;overflow-wrap:anywhere}
+#mail{white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px;line-height:1.55;max-width:68ch;max-height:max(300px,42dvh);overflow:auto;padding-bottom:4px}
+mark{background:#ffedb2;color:inherit;border-radius:3px;box-shadow:0 0 0 2px #ffedb2}
+aside{grid-area:terms;padding:28px clamp(20px,2vw,36px);border-left:1px solid var(--line);min-width:0}
+.notice{align-items:flex-start;background:#e1f0e6;color:#14533f;border:1px solid #c0decb;border-radius:10px;padding:16px;gap:11px;margin-bottom:28px}
+.notice[data-tone=hold],.notice[data-tone=clarify]{background:#fff2d5;color:#754207;border-color:#ebd5a5}.notice[data-tone=block]{background:#ffebe2;color:#962f24;border-color:#f3cec0}.notice[data-tone=archive]{background:#edf0ec;color:#40524c;border-color:var(--line)}
+.notice b{display:block;font-size:15px;letter-spacing:-.2px}.notice p{font-size:14px;margin-top:4px}.help{font-size:13px;color:var(--muted);margin:5px 0 13px}
+.term{width:100%;display:grid;grid-template-columns:1fr 16px;align-items:center;border-bottom:1px solid var(--line);padding:13px 0;gap:2px 7px;overflow-wrap:anywhere}
+.term small{font-size:12px;font-weight:500;color:var(--muted);grid-column:1}
+.term b{grid-column:1;font-size:15px;line-height:1.35;font-weight:600;min-width:0}
+.term svg{grid-column:2;grid-row:1/3;color:#668476}
+.term[aria-pressed=true] b,.term:hover:enabled b{text-decoration-line:underline;text-decoration-color:#e5b849;text-underline-offset:5px;text-decoration-thickness:3px}
+.term:first-child b{font-size:27px;letter-spacing:-.9px;color:var(--pine);font-variant-numeric:tabular-nums}
+.term:disabled b{color:#69736e;font-weight:400;font-size:14px;letter-spacing:0}
+section{grid-area:reply;background:#fff;padding:0 clamp(24px,3vw,56px) 28px;min-width:0}
+.composer{border:1px solid #b5c9bd;border-radius:12px;box-shadow:0 3px 10px #14372209;overflow:hidden;background:#fff}
+.composeTop{padding:15px 19px 0}.composeTop b{font-size:15px;display:flex;gap:7px;align-items:center}
+#draft{display:block;border:0;background:transparent;width:100%;resize:vertical;min-height:125px;padding:12px 19px;font-size:15px;line-height:1.5}
+#draft:focus{outline-offset:-3px}.controls{padding:12px 16px;border-top:1px solid var(--line);justify-content:flex-end;gap:16px;flex-wrap:wrap}
+#status{margin-right:auto;font-size:12px;color:var(--muted)}[hidden]{display:none!important}
+dialog{border:1px solid var(--line);color:var(--ink);padding:24px;border-radius:14px;max-width:min(550px,92vw)}dialog::backdrop{background:#11291f66}
+dialog input,dialog textarea{display:block;background:white;width:100%;border:1px solid #9caea3;border-radius:6px;padding:10px;margin:4px 0 16px}
+@media(min-width:1001px) and (max-height:805px){
+header{height:56px}main{min-height:calc(100dvh - 56px)}article{padding-top:18px;padding-bottom:16px}h1{margin:10px 0 14px;font-size:30px}#mail{font-size:15px;line-height:1.43;max-height:280px}aside{padding-top:18px}.notice{margin-bottom:18px;padding:12px}.term{padding:9px 0}section{padding-bottom:16px}.composeTop{padding-top:11px}#draft{min-height:105px;padding-top:8px;line-height:1.4}.controls{padding:9px 14px}.item{padding:10px}
+}
+@media(max-width:1000px){
+main{grid-template-columns:minmax(0,1fr) 305px;grid-template-areas:"list list" "mail terms" "reply terms";grid-template-rows:auto 1fr auto}nav{padding:8px 12px;border:0;border-bottom:1px solid var(--line)}nav h2{display:none}#list{display:flex;gap:5px}.item{width:207px;flex:none;padding:9px}.item .lines small{display:none}.env{display:none}header{gap:16px;padding:0 16px}#mail{max-height:none}
+}
+@media(max-width:730px){
+main{display:block}header{height:57px;gap:14px;padding:0 12px}.identity{font-size:21px;gap:6px}header{gap:10px}.identity svg{width:26px}header .btn{padding:0 10px;font-size:13px;min-height:36px}header .quiet svg,header .btn svg{display:none}.wide{display:none}article,aside,section{padding:20px;border:0}aside{border-block:1px solid var(--line)}.notice{margin-bottom:18px}#fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.term{padding:11px 0;align-content:start}.term:first-child b{font-size:21px}#status{width:100%}.controls{gap:12px}h1{margin:14px 0}#draft{min-height:232px;font-size:16px}.composeTop{padding:14px 16px 0}}
+@media(min-width:731px) and (max-width:1150px){#draft{min-height:172px}}
+@media(max-width:355px){header{gap:6px;padding:0 7px}.identity svg{display:none}header .btn,header .quiet{font-size:12px}}
+#mail{position:relative;text-wrap:pretty}
+#list{grid-template-columns:minmax(0,1fr)}
+</style>
+<body>
+<header>
+<div class="identity"><svg width="35" height="32" viewBox="0 0 36 32" aria-hidden="true"><path fill="#d7f385" d="M1 5h14l9 10-9 10H1l9-10Z"/><path fill="#86cc9e" d="M18 5h6l10 10-10 10h-6l9-10Z"/></svg>DealDesk<span class="env">Synthetic inbox</span></div>
+<button class="quiet" id="results"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 17V9m6 8V3m6 14v-6"/></svg><span>Test results</span></button>
+<button id="paste" class="btn"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.7"><path d="M8 2v12M2 8h12"/></svg>Paste email</button>
+</header>
+<main>
+<nav aria-label="Synthetic inbox"><h2>Inbox <span id="count"></span></h2><div id="list"></div></nav>
+<article>
+<div class="row"><span class="kicker" id="kind"></span><button class="quiet" id="edit"><svg width="15" height="15" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M2 11 11 2l3 3-9 9-3 .3Zm7-7 3 3"/></svg>Edit email</button></div>
+<h1 id="subject"></h1><div id="mail"></div>
+</article>
+<aside aria-label="Analysis">
+<div class="notice" id="verdict" aria-live="polite"><svg width="20" height="22" viewBox="0 0 22 22" stroke="currentColor" fill="none" stroke-width="1.7"><circle cx="11" cy="11" r="9"/><path id="sign" d="M7 11l3 3 5-6"/></svg><div><b id="action"></b><p id="reason"></p></div></div>
+<h2>Deal terms</h2><p class="help">Select a term to find it in the email.</p><div id="fields"></div>
+</aside>
+<section aria-label="Draft">
+<div class="composer"><div class="row composeTop"><b><svg width="17" height="17" viewBox="0 0 18 18" stroke="#11634e" stroke-width="1.8" fill="none" stroke-linejoin="round"><path d="M8 3 2 9l6 6v-3c4 0 6 1 8 3 0-6-3-9-8-9Z"/></svg>Reply draft</b><button class="quiet" id="restore">Reset draft</button></div>
+<textarea aria-label="Reply draft" id="draft" rows="5" spellcheck="false"></textarea>
+<div class="controls"><span id="status" role="status">Local only · Nothing sent</span><button class="quiet" id="reject">Reject</button><button class="btn" id="approve">Approve draft</button></div></div>
+</section>
+</main>
+<template id="item"><button class="item"><span class="avatar" aria-hidden="true"></span><span class="lines"><b></b><small></small><span class="state"></span></span></button></template>
+<template id="term"><button class="term"><small></small><b></b><svg width="16" height="16" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.5" fill="none" aria-hidden="true"><path d="M7 5l4-3a3.6 3.6 0 0 1 5 5l-4 4m-1 2-4 3a3.6 3.6 0 0 1-5-5l4-4M6 12l6-6"/></svg></button></template>
+<dialog id="sourceDialog" aria-labelledby="sourceTitle">
+<form id="sourceForm"><h2 id="sourceTitle">Paste a synthetic email</h2>
+<p class="help">Use fictional examples only. Nothing is sent.</p>
+<label>Subject (optional)<input id="sourceSubject" maxlength="160"></label>
+<label>Email body<textarea id="sourceBody" rows="8" maxlength="6000" required></textarea></label>
+<p id="sourceError" role="alert"></p><div class="row"><button class="quiet" type="button" id="sourceCancel">Cancel</button><button class="btn" type="submit">Analyze</button></div>
+</form></dialog>
+<dialog id="resultsDialog" aria-labelledby="reportTitle"><div class="row"><h2 id="reportTitle">Test results</h2><button id="resultsClose" class="quiet">Close</button></div>
+<p class="help">Local checks · No official Arena score</p><div id="metrics" style="white-space:pre-wrap;overflow-wrap:anywhere"></div></dialog>
+<script src="intent.js"></script><script src="engine.js"></script><script src="bundle.js"></script><script src="view.js"></script><script src="app.js"></script>
+</body></html>

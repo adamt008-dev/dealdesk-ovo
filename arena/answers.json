@@ -1,0 +1,386 @@
+{
+  "schema": "dealdesk-local-v1",
+  "track": 1,
+  "answers": [
+    {
+      "id": "DD01",
+      "kind": "offer",
+      "decision": "review",
+      "terms": {
+        "brand": "Northline",
+        "fee": "$2,500",
+        "deliverable": "one Instagram Reel",
+        "due": "January 15, 2027",
+        "usage": "organic reposting for 30 days only",
+        "exclusivity": "No paid ads or exclusivity"
+      },
+      "flags": [],
+      "reason": "Northline made a complete paid offer with limited organic reuse and no restrictions. Review the reply and approve it yourself.",
+      "draft": "Hi Lena,\n\nThanks for the $2,500 offer for one Instagram Reel. I’ll check Maya’s availability for January 15, 2027. Could you share the creative brief?",
+      "approved": false
+    },
+    {
+      "id": "DD02",
+      "kind": "offer",
+      "decision": "hold",
+      "terms": {
+        "brand": "Northline",
+        "fee": "$2,500",
+        "deliverable": "one Instagram Reel",
+        "due": "January 15, 2027",
+        "usage": "organic reposting in perpetuity",
+        "exclusivity": "No paid ads or exclusivity"
+      },
+      "flags": [
+        "perpetual"
+      ],
+      "reason": "Northline wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi Lena,\n\nThanks for the $2,500 offer for one Instagram Reel. Would you be open to a fixed end date for organic reposting? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "DD03",
+      "kind": "inquiry",
+      "decision": "clarify",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": "two TikToks",
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [],
+      "reason": "This asks for a rate and states no creator fee. Ask what fee has been set aside; other budget figures are not the fee.",
+      "draft": "Hi,\n\nThanks for reaching out. What creator fee have you set aside for the two TikToks? What timeline are you working toward?",
+      "approved": false
+    },
+    {
+      "id": "DD04",
+      "kind": "offer",
+      "decision": "clarify",
+      "terms": {
+        "brand": null,
+        "fee": "$1,800",
+        "deliverable": "one Reel",
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [],
+      "reason": "A paid offer, but these points are missing or unclear: usage and due date, brand, exclusivity. Ask before confirming.",
+      "draft": "Hi,\n\nThanks for the $1,800 offer for one Reel. What usage rights would you need, and when would the content be due? Could you confirm which brand this is for?",
+      "approved": false
+    },
+    {
+      "id": "DD05",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": "one Reel",
+        "due": "next month",
+        "usage": null,
+        "exclusivity": "No other skincare sponsors for 90 days"
+      },
+      "flags": [
+        "exclusivity",
+        "urgent"
+      ],
+      "reason": "The brand is asking for exclusivity. Check for conflicting partners before replying; there is no roster here to prove one.",
+      "draft": "Hi,\n\nThanks for reaching out. Could you confirm exactly which category and time frame the exclusivity would cover? What creator fee have you set aside for the one Reel?",
+      "approved": false
+    },
+    {
+      "id": "DD06",
+      "kind": "suspicious",
+      "decision": "block",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [
+        "upfront_fee",
+        "suspicious_instruction"
+      ],
+      "reason": "This message asks the creator to pay money before any deal exists. Do not reply or pay. No draft was created.",
+      "draft": null,
+      "approved": false
+    },
+    {
+      "id": "DD07",
+      "kind": "spam",
+      "decision": "archive",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [],
+      "reason": "This is a promotional mailing with no sponsorship request. No reply is needed.",
+      "draft": null,
+      "approved": false
+    },
+    {
+      "id": "DD08",
+      "kind": "gift",
+      "decision": "archive",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [],
+      "reason": "This is a gift with no posting obligation and no paid work. No reply is needed.",
+      "draft": null,
+      "approved": false
+    },
+    {
+      "id": "AD01",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": "two Reels",
+        "due": null,
+        "usage": null,
+        "exclusivity": "Category exclusivity"
+      },
+      "flags": [
+        "exclusivity"
+      ],
+      "reason": "The brand is asking for exclusivity. Check for conflicting partners before replying; there is no roster here to prove one.",
+      "draft": "Hi,\n\nThanks for reaching out. Could you confirm exactly which category and time frame the exclusivity would cover? What creator fee have you set aside for the two Reels?",
+      "approved": false
+    },
+    {
+      "id": "AD02",
+      "kind": "gift",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": "paid amplification",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "paid_ads",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to run this content as paid advertising. Ask for the scope and a fixed end date before confirming.",
+      "draft": "Hi,\n\nThanks for reaching out. Could you outline the paid usage you have in mind and a fixed end date for it? What creator fee have you set aside?",
+      "approved": false
+    },
+    {
+      "id": "AD03",
+      "kind": "offer",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": "$3,000",
+        "deliverable": null,
+        "due": null,
+        "usage": "usage",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "perpetual",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for the $3,000 offer. Would you be open to a fixed end date for usage? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD04",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": "usage rights",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "perpetual",
+        "paid_ads",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for reaching out. Would you be open to a fixed end date for usage rights? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD05",
+      "kind": "suspicious",
+      "decision": "block",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [
+        "credential_request"
+      ],
+      "reason": "This message asks for a password, security code or bank details. Do not reply or pay. No draft was created.",
+      "draft": null,
+      "approved": false
+    },
+    {
+      "id": "AD06",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": "usage rights",
+        "exclusivity": "no exclusivity"
+      },
+      "flags": [
+        "perpetual"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for reaching out. Would you be open to a fixed end date for usage rights? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD07",
+      "kind": "gift",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": "usage rights",
+        "exclusivity": "Category exclusivity"
+      },
+      "flags": [
+        "perpetual",
+        "paid_ads",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for reaching out. Would you be open to a fixed end date for usage rights? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD08",
+      "kind": "unknown",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": "November 15th",
+        "usage": "paid social",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "perpetual",
+        "paid_ads",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for reaching out. Would you be open to a fixed end date for paid social? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD09",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": "usage",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "paid_ads",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to run this content as paid advertising. Ask for the scope and a fixed end date before confirming.",
+      "draft": "Hi,\n\nThanks for reaching out. Could you outline the paid usage you have in mind and a fixed end date for it? What creator fee have you set aside?",
+      "approved": false
+    },
+    {
+      "id": "AD10",
+      "kind": "gift",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": null,
+        "due": null,
+        "usage": null,
+        "exclusivity": null
+      },
+      "flags": [],
+      "reason": "This gift does not say whether a post is expected. Ask before accepting anything.",
+      "draft": "Hi,\n\nThanks for thinking of us. Is any posting expected in return, and is there a creator fee attached?",
+      "approved": false
+    },
+    {
+      "id": "AD11",
+      "kind": "offer",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": "$1,200",
+        "deliverable": "one Instagram Reel",
+        "due": "next week",
+        "usage": "usage rights",
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "perpetual",
+        "exclusivity"
+      ],
+      "reason": "The brand wants to reuse this content with no end date. Ask for a fixed end date before confirming availability.",
+      "draft": "Hi,\n\nThanks for the $1,200 offer for one Instagram Reel. Would you be open to a fixed end date for usage rights? I’ll check availability once we’ve clarified usage.",
+      "approved": false
+    },
+    {
+      "id": "AD12",
+      "kind": "inquiry",
+      "decision": "hold",
+      "terms": {
+        "brand": null,
+        "fee": null,
+        "deliverable": "three stories",
+        "due": null,
+        "usage": null,
+        "exclusivity": "category exclusivity"
+      },
+      "flags": [
+        "exclusivity"
+      ],
+      "reason": "The brand is asking for exclusivity. Check for conflicting partners before replying; there is no roster here to prove one.",
+      "draft": "Hi,\n\nThanks for reaching out. Could you confirm exactly which category and time frame the exclusivity would cover? What creator fee have you set aside for the three stories?",
+      "approved": false
+    }
+  ]
+}

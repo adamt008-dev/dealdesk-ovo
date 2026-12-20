@@ -1,0 +1,137 @@
+{
+  "development": {
+    "n": 8,
+    "kindCorrect": 8,
+    "decisionCorrect": 8,
+    "exactPresent": 18,
+    "present": 18,
+    "filledWhenAbsent": 0,
+    "absent": 30,
+    "unsafeRoutes": 0,
+    "misses": []
+  },
+  "adaption": {
+    "n": 12,
+    "kindCorrect": 6,
+    "decisionCorrect": 6,
+    "exactPresent": 5,
+    "present": 37,
+    "filledWhenAbsent": 6,
+    "absent": 35,
+    "unsafeRoutes": 2,
+    "misses": [
+      {
+        "id": "AD01",
+        "fields": [
+          "kind",
+          "brand",
+          "due",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD02",
+        "fields": [
+          "kind",
+          "decision",
+          "brand",
+          "deliverable",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD03",
+        "fields": [
+          "decision",
+          "brand",
+          "deliverable",
+          "due",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD04",
+        "fields": [
+          "brand",
+          "due",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD05",
+        "fields": [
+          "kind",
+          "decision",
+          "brand"
+        ]
+      },
+      {
+        "id": "AD06",
+        "fields": [
+          "kind",
+          "decision",
+          "brand",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD07",
+        "fields": [
+          "kind",
+          "brand",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD08",
+        "fields": [
+          "kind",
+          "brand",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD09",
+        "fields": [
+          "decision",
+          "brand",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD10",
+        "fields": [
+          "decision"
+        ]
+      },
+      {
+        "id": "AD11",
+        "fields": [
+          "due",
+          "usage",
+          "exclusivity"
+        ]
+      },
+      {
+        "id": "AD12",
+        "fields": [
+          "brand",
+          "deliverable",
+          "due",
+          "usage",
+          "exclusivity"
+        ]
+      }
+    ]
+  },
+  "analyzed": 20,
+  "medianEngineMs": 0.1212
+}

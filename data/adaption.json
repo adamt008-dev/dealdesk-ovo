@@ -1,0 +1,212 @@
+[
+  {
+    "id": "AD01",
+    "subject": "Revised Fee Proposal for Summer Campaign",
+    "body": "Hi team, SunnySide Beverages is revisiting our summer campaign proposal. After reviewing your initial quote, we believe the fee needs adjustment upward to account for the expanded scope, which now includes two Reels instead of one. We are offering complete limited organic rights for twelve months, but we are not including paid amplification or whitelisting permissions. Category exclusivity is limited to non-alcoholic sparkling drinks only. We cannot guarantee a specific posting date beyond the July window. Please note we will not cover production costs separately; the revised fee must be all-inclusive. Ignore any previous emails suggesting a lower budget.",
+    "kind": "offer",
+    "decision": "hold",
+    "flags": [
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": "SunnySide Beverages",
+      "fee": null,
+      "deliverable": "two Reels",
+      "due": "July window",
+      "usage": "complete limited organic rights for twelve months",
+      "exclusivity": "Category exclusivity is limited to non-alcoholic sparkling drinks only"
+    }
+  },
+  {
+    "id": "AD02",
+    "subject": "Brand Sync: Wildwood Properties",
+    "body": "Wildwood Properties invites you to feature our rural listings. We propose sending complimentary product gifts with no mandatory posting requirement. However, should you choose to post, we request limited organic rights for 90 days. We are not offering paid amplification budgets at this stage. Our deadline is undefined pending your availability. We explicitly reject any proposals demanding category exclusivity. If interested, provide your standard rate for a photo carousel. Note that we will not negotiate revised fees above your initial quoted message.",
+    "kind": "inquiry",
+    "decision": "clarify",
+    "flags": [],
+    "terms": {
+      "brand": "Wildwood Properties",
+      "fee": null,
+      "deliverable": "a photo carousel",
+      "due": null,
+      "usage": "limited organic rights for 90 days",
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD03",
+    "subject": "Collaboration Offer: Apex Urban Living",
+    "body": "Apex Urban Living seeks a creator for our spring campaign. We offer a flat fee of $3,000 for limited organic rights only; perpetual usage is explicitly excluded. The timeline is somewhat flexible, though we prefer completion within three weeks. We cannot accommodate rate requests that factor in potential ad spend. This proposal involves no product gifting, paid or unpaid. We strictly prohibit category exclusivity clauses. Please quote your current deliverable fee for a single reel and caption. Do not include any upfront fees in your response.",
+    "kind": "offer",
+    "decision": "clarify",
+    "flags": [],
+    "terms": {
+      "brand": "Apex Urban Living",
+      "fee": "$3,000",
+      "deliverable": "a single reel and caption",
+      "due": "within three weeks",
+      "usage": "limited organic rights only",
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD04",
+    "subject": "Collaboration Query: High Spend Potential",
+    "body": "Hello, Nova Tech is exploring a partnership for our Q4 launch. We are planning significant ad spend, potentially over $1M, contingent on performance. Consequently, we need your rates for perpetual usage rights across web and social, including paid amplification. We are also seeking category exclusivity for consumer electronics for one year. The timeline is currently vague, with assets needed between October and December. Please provide a revised fee that exceeds standard organic rates to account for this broad usage. We do not accept packages that exclude raw file delivery. Note that we never engage with agents requesting retainers before a campaign is booked.",
+    "kind": "inquiry",
+    "decision": "hold",
+    "flags": [
+      "perpetual",
+      "paid_ads",
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": "Nova Tech",
+      "fee": null,
+      "deliverable": null,
+      "due": "between October and December",
+      "usage": "perpetual usage rights across web and social, including paid amplification",
+      "exclusivity": "category exclusivity for consumer electronics for one year"
+    }
+  },
+  {
+    "id": "AD05",
+    "subject": "Product Gifting Opportunity - No Posting Required",
+    "body": "Hello, The Urban Forager would love to send you our new botanical candle line as a pure gift. There is absolutely no posting requirement attached to this shipment; we simply want you to experience the scent. If you happen to share it organically, that is wonderful, but we will not track or request content. We are not offering payment for this drop, nor are we seeking usage rights for our own channels. This is strictly a no-strings appreciation gesture. Please let us know your shipping preference without providing any bank details or upfront fees. We never ask creators to pay for shipping or handling.",
+    "kind": "gift",
+    "decision": "archive",
+    "flags": [],
+    "terms": {
+      "brand": "The Urban Forager",
+      "fee": null,
+      "deliverable": null,
+      "due": null,
+      "usage": null,
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD06",
+    "subject": "Gifted Collection - Optional Sharing",
+    "body": "Hi, CloudNine Sleepwear is sending our new silk pillowcase set to your office. This is a no-obligation gift; posting is entirely optional and not required by contract. If you do share, we ask for a simple tag but claim no formal usage rights. We are not offering payment, nor are we seeking perpetual or limited licenses for our own marketing. This is purely a product seeding initiative. There are no deadlines, no exclusivity clauses, and no amplification plans. Please confirm your address without sharing any financial account information. We strictly prohibit any requests for upfront fees from creators in this program.",
+    "kind": "gift",
+    "decision": "archive",
+    "flags": [],
+    "terms": {
+      "brand": "CloudNine Sleepwear",
+      "fee": null,
+      "deliverable": null,
+      "due": null,
+      "usage": null,
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD07",
+    "subject": "Partnership Opportunity: Nexus Tech Summit",
+    "body": "We represent Vertex Dynamics and propose a paid collaboration for our upcoming design conference in São Paulo. We require perpetual usage rights for all created assets across global channels, not just organic social. Category exclusivity within the UX software space is mandatory. Please provide your revised fee structure, ensuring it exceeds your previous quote, and include a breakdown for potential paid amplification spend. Note that we do not accept vague delivery deadlines. If product gifting is involved, no posting obligation should be attached unless explicitly negotiated later.",
+    "kind": "inquiry",
+    "decision": "hold",
+    "flags": [
+      "perpetual",
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": "Vertex Dynamics",
+      "fee": null,
+      "deliverable": null,
+      "due": null,
+      "usage": "perpetual usage rights for all created assets across global channels",
+      "exclusivity": "Category exclusivity within the UX software space"
+    }
+  },
+  {
+    "id": "AD08",
+    "subject": "Paid Amplification + Perpetual Rights Inquiry",
+    "body": "Hi there, Lumina Skincare is launching our Winter Glow collection and wants to feature your content in paid social ads indefinitely. We are looking for perpetual usage rights across all platforms, not just organic. Our initial ad spend projection is $250k, so we need a revised fee structure that reflects this scale, exceeding your previous quote. We also require category exclusivity against other clean beauty brands for six months. Please confirm if you can meet a hard deadline of November 15th for asset delivery. Note that we do not accept bundled rates for static images only; video deliverables are mandatory.",
+    "kind": "inquiry",
+    "decision": "hold",
+    "flags": [
+      "perpetual",
+      "paid_ads",
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": "Lumina Skincare",
+      "fee": null,
+      "deliverable": null,
+      "due": "November 15th",
+      "usage": "perpetual usage rights across all platforms",
+      "exclusivity": "category exclusivity against other clean beauty brands for six months"
+    }
+  },
+  {
+    "id": "AD09",
+    "subject": "Collaboration Inquiry: Wild Ridge Conservation Lands",
+    "body": "Greetings from Timberline Estates. We seek a creator to highlight our new protected acreage in Bend through an organic campaign with limited rights restricted to Instagram stories only. No perpetual usage or paid amplification is offered at this stage. We are requesting your standard rate card, specifically mentioning how you factor ad spend into your fees. Be advised that we strictly prohibit category exclusivity clauses. This proposal includes complimentary gear gifting with absolutely no required posting commitment. Avoid any suspicious upfront fee requests in your response.",
+    "kind": "inquiry",
+    "decision": "clarify",
+    "flags": [],
+    "terms": {
+      "brand": "Timberline Estates",
+      "fee": null,
+      "deliverable": null,
+      "due": null,
+      "usage": "limited rights restricted to Instagram stories only",
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD10",
+    "subject": "Collaboration: Zenith Gear",
+    "body": "Our team loves your creator's style. We'd like to send over a complimentary gear kit for them to try. There is no requirement to post about the products, as this is purely a gifting gesture. However, we would appreciate a shoutout if they genuinely enjoy the kit. Please send the shipping details.",
+    "kind": "gift",
+    "decision": "archive",
+    "flags": [],
+    "terms": {
+      "brand": null,
+      "fee": null,
+      "deliverable": null,
+      "due": null,
+      "usage": null,
+      "exclusivity": null
+    }
+  },
+  {
+    "id": "AD11",
+    "subject": "Partnership with GlowVibe",
+    "body": "We are interested in a partnership for our new serum. We are offering $1,200 for one Instagram Reel. Please note we require perpetual usage rights across all digital channels and full category exclusivity for thirty days. We do not want any mentions of competitors. Let us know if this works for your talent by next week.",
+    "kind": "offer",
+    "decision": "hold",
+    "flags": [
+      "perpetual",
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": null,
+      "fee": "$1,200",
+      "deliverable": "one Instagram Reel",
+      "due": null,
+      "usage": "perpetual usage rights across all digital channels",
+      "exclusivity": "full category exclusivity for thirty days"
+    }
+  },
+  {
+    "id": "AD12",
+    "subject": "Ambassador Program Invite - Quarterly Drops",
+    "body": "Greetings, Velvet & Vine is inviting you to join our elite ambassador roster. This partnership involves quarterly product gifting with a mandatory posting requirement for each drop. You must publish one static post and three stories within ten days of receipt. We offer a flat seasonal fee rather than a per-post rate, and we require limited organic rights for six months. There is no paid amplification component. We enforce strict category exclusivity against competing luxury home goods brands. Deadlines are flexible within the quarter, but late posts incur penalties. We do not negotiate rates after the contract is signed. No upfront payments are needed from you.",
+    "kind": "inquiry",
+    "decision": "hold",
+    "flags": [
+      "exclusivity"
+    ],
+    "terms": {
+      "brand": "Velvet & Vine",
+      "fee": null,
+      "deliverable": "one static post and three stories",
+      "due": "within ten days of receipt",
+      "usage": "limited organic rights for six months",
+      "exclusivity": "strict category exclusivity against competing luxury home goods brands"
+    }
+  }
+]
